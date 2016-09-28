@@ -1,1 +1,1 @@
-Welcome to the openconfig-demo wiki!
+Welcome to the repository wiki!
