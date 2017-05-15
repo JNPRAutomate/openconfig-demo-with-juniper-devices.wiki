@@ -1,1 +1,1 @@
-Welcome to the openconfig-demo-in-ams wiki!
+Welcome to the openconfig-demo-with-juniper-devices wiki!
